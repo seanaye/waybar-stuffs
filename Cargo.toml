@@ -1,0 +1,9 @@
+[workspace]
+resolver = 2
+members = "bins/*"
+
+[dependencies]
+serde = "1"
+tokio = "1"
+serde_json = "1"
+thiserror = "1"
